@@ -1,5 +1,5 @@
-#### API flow
-###### Use Case dependent
+## API flow
+#### Use Case dependent
 Make use of the API functions having on mind the following order:     
 * UxBeginUseCase(0, "Button O");
    * UxBeginAction(0, "Button X");
@@ -16,7 +16,7 @@ Make use of the API functions having on mind the following order:
    * ...
 * UxCompleteUseCase(0, "Button O");
 
-###### Use Case independent (pending feature)
+#### Use Case independent (pending feature)
 A version will be released soon that will allow use case independent use of the API, but with loss of all rich metadata that relate the use cases tested. Make use of two of the API functions having on mind the following order:
 * UxSetInteraction("Button X");
 * UxSetInteraction("Button Y");
@@ -24,7 +24,7 @@ A version will be released soon that will allow use case independent use of the 
 * ...
 * UxCompleteSession("Button B");
 
-#### Algorithm
+## Algorithm
 
 The algorithm of the tool will strictly follow the order presented above. A step can be started only if the previous step has been completed; an action can be completed, if all of its content steps have been completed. In the same way, a use case is considered as completed, if all actions have been executed. Only then the tool will generate a ```CSV``` file that will be exported. The ```UxSetInteraction()``` function can be used at any point of this order.
 
