@@ -1,1 +1,1 @@
-Welcome to the ux-tracking-tool wiki!
+Welcome to the wiki of the User research tracking tool for behavioral analysis!
