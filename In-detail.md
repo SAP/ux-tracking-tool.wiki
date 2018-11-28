@@ -1,4 +1,4 @@
-## API flow
+## Flow
 #### Use Case dependent
 Make use of the API functions having on mind the following order:     
 * UxBeginUseCase(0, "Button O");
