@@ -1,5 +1,5 @@
 ## Flow
-#### Use Case dependent
+### Use Case dependent
 Make use of the API functions having on mind the following order:     
 * UxBeginUseCase(0, "Button O");
    * UxBeginAction(0, "Button X");
@@ -16,7 +16,7 @@ Make use of the API functions having on mind the following order:
    * ...
 * UxCompleteUseCase(0, "Button O");
 
-#### Use Case independent (pending feature)
+### Use Case independent (pending feature)
 A version will be released soon that will allow use case independent use of the API, but with loss of all rich metadata that relate the use cases tested. Make use of two of the API functions having on mind the following order:
 * UxSetInteraction("Button X");
 * UxSetInteraction("Button Y");
