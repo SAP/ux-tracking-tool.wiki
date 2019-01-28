@@ -1,4 +1,4 @@
-#### How can it be used?     
+### How can it be used?     
 By applying the functions given by the API. These functions can be triggered on certain events:
 
 ```javascript
