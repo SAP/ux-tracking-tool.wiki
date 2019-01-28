@@ -1,2 +1,2 @@
-## Demo
+## Where you can someone try it?
 Visit the following demo page that is also included in the repository and open the console of your browser to view the logs that the tool prints. Find the demo page [here](https://sap.github.io/ux-tracking-tool/demo/explicitly/index.html).
