@@ -16,17 +16,17 @@ Make use of the API functions having on mind the following order:
    * ...
 * UxCompleteUseCase(0, "Button O");
 
-### Use Case independent (pending feature)
-A version will be released soon that will allow use case independent use of the API, but with loss of all rich metadata that relate the use cases tested. Make use of two of the API functions having on mind the following order:
-* UxSetInteraction("Button X");
-* UxSetInteraction("Button Y");
-* UxSetInteraction("Button A");
-* ...
-* UxCompleteSession("Button B");
-
 ## Algorithm
 
 The algorithm of the tool will strictly follow the order presented above. A step can be started only if the previous step has been completed; an action can be completed, if all of its content steps have been completed. In the same way, a use case is considered as completed, if all actions have been executed. Only then the tool will generate a ```CSV``` file that will be exported. The ```UxSetInteraction()``` function can be used at any point of this order.
 
-The reason for this approach is to keep the intregrity of the results of the usability tests with respect to the use cases that will be provided as a measuring basis.
+The reason for this approach is to keep the integrity of the results of the usability tests with respect to the use cases that will be provided as a measuring basis.
 
+## Template file
+
+Open the [UseCaseData.json](https://github.com/SAP/ux-tracking-tool/blob/master/UseCaseData.json) file that contains the use case related information structured hierarchically.
+* In the example, in order to keep it simple, we have actually a single use case with two actions.
+* The number of use cases, actions and steps can be edited according to the needs of the usability testing.
+* The use case has an `ID` and a `title` that can be edited.
+* The action have also an `ID`, a `title` and a `description` that can be edited.
+* Each action contains further steps. Tehse steps have also an `ID`, a `title` and a `description` that can be edited.
